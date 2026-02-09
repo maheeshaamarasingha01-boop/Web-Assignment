@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width,initial-scale=1" >
+  <title>Readify — Reading Flow</title>
+  <meta name="description" content="Minimal reading mode with cozy sounds and completed books tracker." >
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <style>
+    .flow-area{ min-height: 240px; padding:1rem; background:#0f142a; border:1px solid #2a2d44; border-radius:12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="brand"><span class="logo"></span> Readify</div>
+      <nav>
+        <ul>
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./explorer.html">Book Explorer</a></li>
+          <li><a href="./tracker.html">Tracker</a></li>
+          <li><a href="./recommender.html">Recommender</a></li>
+          <li><a href="./flow.html">Reading Flow</a></li>
+          <li><a href="./feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <div class="container mobile-nav">
+      <a href="./home.html">Home</a>
+      <a href="./explorer.html">Book Explorer</a>
+      <a href="./tracker.html">Tracker</a>
+      <a href="./recommender.html">Recommender</a>
+      <a href="./flow.html">Reading Flow</a>
+      <a href="./feedback.html">Feedback</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Reading Flow</h1>
+    <div class="grid cols-3">
+      
+
+      <section class="card" style="grid-column: span 2;">
+        <h2>Completed Books</h2>
+        <p>Books you’ve finished (synced with your Reading List).</p>
+        <div id="completed" class="grid cols-3"></div>
+      </section>
+    </div>
+
+    <section class="section">
+      <h3>Distraction‑free Area</h3>
+      <div class="flow-area" 
+        contenteditable="true"
+        role="textbox" 
+        aria-label="Notes area" 
+        spellcheck="true">
+        Start typing notes or copy a passage here...
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p class="badge">Tip: add books via the Recommender page.</p>
+      <p><small>&copy; <span id="year"></span> Readify</small></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+  <script type="module" src="./flow.js"></script>
+  
+</body>
+</html>

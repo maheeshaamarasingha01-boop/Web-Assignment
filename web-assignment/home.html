@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width,initial-scale=1" >
+  <title>Readify — Read More, Love Books</title>
+  <meta name="description" content="Readify: book explorer, progress tracker, random recommendations, and cozy reading flow." >
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar" role="navigation" aria-label="Primary">
+      <div class="brand"><span class="logo" aria-hidden="true"></span> Readify</div>
+      <nav aria-label="Desktop">
+        <ul>
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./explorer.html">Book Explorer</a></li>
+          <li><a href="./tracker.html">Tracker</a></li>
+          <li><a href="./recommender.html">Recommender</a></li>
+          <li><a href="./flow.html">Reading Flow</a></li>
+          <li><a href="./feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <nav class="container mobile-nav" aria-label="Mobile">
+      <a href="./home.html">Home</a>
+      <a href="./explorer.html">Book Explorer</a>
+      <a href="./tracker.html">Tracker</a>
+      <a href="./recommender.html">Recommender</a>
+      <a href="./flow.html">Reading Flow</a>
+      <a href="./feedback.html">Feedback</a>
+    </nav>
+  </header>
+  
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <h2 class="sr-only">Welcome to Readify</h2>
+      <div class="hero-quote reveal" aria-live="polite">
+        <div class="badge">Daily Quote</div>
+        <p class="quote-text" style="margin:.6rem 0 0;"></p>
+        <p class="quote-meta"></p>
+      </div>
+      <figure class="hero-img reveal">
+        <img src="./image/hero.jpg" alt="Illustration of reading" >
+        <figcaption class="hero-badge">Find your next favourite book.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Author of the Day -->
+    <section class="section reveal" aria-labelledby="featTitle">
+      <h2 id="featTitle">Featured</h2>
+      <div id="authorOfDay" class="grid cols-3"></div>
+    </section>
+
+    <!-- Why Readify -->
+    <section class="section grid cols-3 reveal" aria-label="Why Readify?">
+      <div class="card">
+        <h3>Explore</h3>
+        <p>Browse curated books and drill down by genre, title, or author.</p>
+      </div>
+      <div class="card">
+        <h3>Track</h3>
+        <p>Set goals and visualize your reading progress with helpful insights.</p>
+      </div>
+      <div class="card">
+        <h3>Relax</h3>
+        <p>Cozy sounds and a clutter‑free reading flow to keep you in the zone.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <form id="newsletterForm" aria-label="Newsletter signup">
+        <h3>Join our newsletter</h3>
+        <label for="email">Email</label>
+        <input class="input" type="email" id="email" name="email" placeholder="you@example.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+        <p id="newsletterMsg" aria-live="polite" class="badge" style="margin-top:.5rem;"></p>
+      </form>
+      <div>
+        <h3>Readify</h3>
+        <p class="muted">Made with HTML, CSS, and JavaScript. Works offline as a PWA.</p>
+        <p><small>&copy; <span id="year"></span> Readify</small></p>
+      </div>
+    </div>
+  </footer>
+<!-- Scripts -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

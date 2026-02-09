@@ -1,0 +1,13 @@
+{
+  "name": "Readify",
+  "short_name": "Readify",
+  "description": "Book explorer, progress tracker, random recommendations, and cozy reading flow.",
+  "start_url": "./home.html",
+  "display": "standalone",
+  "background_color": "#0f1220",
+  "theme_color": "#7c5cff",
+  "icons": [
+    { "src": "./icons/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./icons/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

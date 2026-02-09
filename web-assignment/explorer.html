@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width,initial-scale=1" >
+  <title>Readify — Book Explorer</title>
+  <meta name="description" content="Search and filter books by genre, title, and author. Open details in a modal with synopsis and ratings." >
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="brand"><span class="logo"></span> Readify</div>
+      <nav>
+        <ul>
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./explorer.html">Book Explorer</a></li>
+          <li><a href="./tracker.html">Tracker</a></li>
+          <li><a href="./recommender.html">Recommender</a></li>
+          <li><a href="./flow.html">Reading Flow</a></li>
+          <li><a href="./feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <div class="container mobile-nav">
+      <a href="./home.html">Home</a>
+      <a href="./explorer.html">Book Explorer</a>
+      <a href="./tracker.html">Tracker</a>
+      <a href="./recommender.html">Recommender</a>
+      <a href="./flow.html">Reading Flow</a>
+      <a href="./feedback.html">Feedback</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Book Explorer</h1>
+    <div class="card">
+      <div class="grid cols-4">
+        <div>
+          <label for="q">Search</label>
+          <input id="q" class="input" type="search" placeholder="Title or author">
+        </div>
+        <div>
+          <label for="genre">Genre</label>
+          <select id="genre">
+            <option value="">All</option>
+            <option value="science-fiction">Science Fiction</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="mystery">Mystery</option>
+            <option value="dystopian">Dystopian</option>
+            <option value="historical">Historical</option>
+            <option value="literary">Literary</option>
+            <option value="mythology">Mythology</option>
+          </select>
+        </div>
+        <div>
+          <label for="length">Length</label>
+
+          <select id="length" class="input">
+            <option value="">All lengths</option>
+            <option value="short">Short</option>
+            <option value="medium">Medium</option>
+            <option value="long">Long</option>
+          </select>
+
+          <button id="clearFilters" class="btn ghost" type="button">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="bookGrid" class="grid cols-3 section" aria-live="polite">
+      <h2>Books</h2>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <header class="container">
+        <h2 id="modalTitle">Book Details</h2>
+        <button class="close" id="modalClose" aria-label="Close">&times;</button>
+      </header>
+      <div class="container" id="modalContent" style="padding-bottom:1rem;"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <p class="badge">Data stored locally; no sign‑in required.</p>
+      <p><small>&copy; <span id="year"></span> Readify</small></p>
+    </div>
+  </footer>
+  
+  <script type="module" src="./main.js"></script>
+  <script type="module" src="./explorer.js"></script>
+  
+</body>
+</html>

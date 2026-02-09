@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width,initial-scale=1" >
+  <title>Readify — Reading Progress Tracker</title>
+  <meta name="description" content="Track your reading progress with visuals and estimates. Save your data locally." >
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="brand"><span class="logo"></span> Readify</div>
+      <nav>
+        <ul>
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./explorer.html">Book Explorer</a></li>
+          <li><a href="./tracker.html">Tracker</a></li>
+          <li><a href="./recommender.html">Recommender</a></li>
+          <li><a href="./flow.html">Reading Flow</a></li>
+          <li><a href="./feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <div class="container mobile-nav">
+      <a href="./home.html">Home</a>
+      <a href="./explorer.html">Book Explorer</a>
+      <a href="./tracker.html">Tracker</a>
+      <a href="./recommender.html">Recommender</a>
+      <a href="./flow.html">Reading Flow</a>
+      <a href="./feedback.html">Feedback</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Reading Progress Tracker</h1>
+    <div class="grid cols-3">
+      <form id="trackerForm" class="card" aria-label="Progress form">
+        <label for="bookTitle">Book Title</label>
+        <input id="bookTitle" class="input" placeholder="e.g., Foundation" required>
+        <label for="total">Total Pages</label>
+        <input id="total" class="input" type="number" min="1" required>
+        <label for="read">Pages Read</label>
+        <input id="read" class="input" type="number" min="0" required>
+        <label for="speed"> Reading speed </label> 
+        <input id="speed" class="input" type="number" min="1" placeholder="pages per day" required>   
+        <div class="progress" role="progressbar"  aria-label="Progress">
+          <span id="bar"></span>
+        </div>
+        <p id="pct" class="badge" style="margin:.6rem 0;">0%</p>
+        <p id="eta"></p>
+        <div id="history" class="grid cols-3 section" role="region" aria-label="Saved progress entries"></div>
+      </form>
+      
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p class="badge">Your data is saved in your browser (localStorage).</p>
+      <p><small>&copy; <span id="year"></span> Readify</small></p>
+    </div>
+  </footer>
+
+<script type="module" src="./main.js"></script>
+<script type="module" src="./tracker.js"></script>
+
+</body>
+</html>
